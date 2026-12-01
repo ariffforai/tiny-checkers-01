@@ -20,3 +20,8 @@ MAKEFUN_ENV_URL=http://localhost:8080 python3 main.py
 ```
 
 It plays the trial against the env and exits when the trial is over.
+
+## v2 trials
+
+king=130, three-trial mean Elo 991 (trial-0 1045, trial-1 906, trial-2 1022).
+Think ~301s of the 360s cap, 0 illegal-move fallbacks, max single move ~3.2s.
